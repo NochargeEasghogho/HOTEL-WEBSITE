@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LELNA SUITES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>
+        LELNA SUITES HOTEL
+    </h1>
+    <P>
+        Your Comfort, Our Priority
+    </P>
+</header>
+<section class="About">
+    <h2>About Us</h2>
+    <p>Located in the Heart of Zuru, Kebbi State,We Provide Luxury Rooms and Excellent Hospitalty</p>
+</section>
+
+<section class="rooms">
+    <h2>Our rooms</h2>
+    <div class="room">
+        <h3>Starndard Room 1</h3>
+        <img src="/image.jpg/starndard one (1).JPG">
+        <p>#15,000 per night</p>
+        <button onclick="bookroom('Starndard room',15000)">Book Now</button>
+        <h3>Starndard Room 2</h3>
+        <img src="/image.jpg/starndard one (2).JPG">
+        <p>#15,000 per night</p>
+        <button onclick="bookroom('Starndard room',15000)">Book Now</button>
+    </div>
+    <div class="room">
+        <h3>Executive  Room 1</h3>
+        <img src="/image.jpg/Executive.JPG">
+        <p>#25,000 per night</p>
+        <button onclick="bookroom('Executive room',25000)">Book Now</button>
+         <h3>Executive  Room 2</h3>
+        <img src="/image.jpg/Executive (2).JPG">
+        <p>#25,000 per night</p>
+        <button onclick="bookroom('Executive room',25000)">Book Now</button>
+    </div>
+
+</section>
+
+<section class="Booking">
+    <h2>Booking Details</h2>
+    <form id="Bookingform">
+        <input type="text" placeholder="full name "required>
+        <input type="email" placeholder="Email" required>
+        <input type="datetime-local" required>
+        <button type="submit">Procced to payment</button>
+    </form>
+</section>
+<footer>
+    <p>
+        @2026 LELNA SUITES HOTEL|Zuru,Kebbi State
+    </p>
+</footer>
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="script.js"></script>
+
+    
+</body>
+</html>
